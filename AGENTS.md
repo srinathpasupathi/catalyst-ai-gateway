@@ -25,7 +25,7 @@ All in `functions/ai_gateway`:
 - Keep `call_id` unique: it stops a repeated write from adding a second row for one call.
 - `SUM(amount_micro)` is read from `{ GatewayCalls: { "SUM(amount_micro)": "123" } }`. Numbers are strings.
 - ZCQL `=` ignores upper and lower case. That is why the key hash is compared again in code.
-- By default, a SELECT returns at most 300 rows by default. `LIMIT` counts from 1.
+- By default, a SELECT returns at most 300 rows. `LIMIT` counts from 1.
 - `API_KEY` is a reserved name for an environment variable, and `result` for a column.
 - Catalyst answers `Authorization: Bearer` with 401. Callers use `x-api-key`.
 
