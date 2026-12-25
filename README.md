@@ -4,6 +4,8 @@ A small server-side gateway for the Claude Messages API, running as one function
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **Tested against a fake provider only.** No call to the real Claude API was made with this code. Try it with a small budget first, and set a spend limit in the [Claude Console](https://platform.claude.com/docs/en/api/rate-limits) as well.
 
 - **One key for each app.** Only a hash of it is stored.
