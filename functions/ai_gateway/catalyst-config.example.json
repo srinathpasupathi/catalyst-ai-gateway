@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "ai_gateway",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "ANTHROPIC_API_KEY": "replace-with-your-provider-key",
+      "ADMIN_KEY_HASH": "replace-with-the-hash-from-npm-run-new-admin-key",
+      "MAX_OUTPUT_TOKENS": "2000"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

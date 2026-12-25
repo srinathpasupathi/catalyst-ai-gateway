@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-ai-gateway",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/ai_gateway",
+    "new-app": "node scripts/new-app.js",
+    "new-admin-key": "node scripts/new-app.js --admin",
+    "test": "node --test test/*.test.js"
+  }
+}
